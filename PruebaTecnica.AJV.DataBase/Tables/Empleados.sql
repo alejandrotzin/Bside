@@ -1,0 +1,9 @@
+﻿CREATE TABLE [dbo].[Empleados]
+(
+	[Id] INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+	Nombre VARCHAR(50) NOT NULL,
+	Correo VARCHAR(50) NOT NULL,
+	Telefono VARCHAR(10) NOT NULL,
+	IdArea INT,
+	CONSTRAINT Fk_Empleado_Area FOREIGN KEY(IdArea) REFERENCES Areas(Id)
+)

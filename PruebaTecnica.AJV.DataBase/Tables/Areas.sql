@@ -1,0 +1,5 @@
+﻿CREATE TABLE [dbo].[Areas]
+(
+	[Id] INT IDENTITY(1,1) NOT NULL PRIMARY KEY,
+	Descripcion VARCHAR(100) NOT NULL
+)

@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="PruebaTecnica.AJV.API/PruebaTecnica.AJV.API.Application/PruebaTecnica.AJV.API.Application.csproj" />
+  <Project Path="PruebaTecnica.AJV.API/PruebaTecnica.AJV.API.Domain/PruebaTecnica.AJV.API.Domain.csproj" />
+  <Project Path="PruebaTecnica.AJV.API/PruebaTecnica.AJV.API.Infrastructure/PruebaTecnica.AJV.API.Infrastructure.csproj" />
+  <Project Path="PruebaTecnica.AJV.API/PruebaTecnica.AJV.API.UI/PruebaTecnica.AJV.API.UI.csproj" />
+  <Project Path="PruebaTecnica.AJV.DataBase/PruebaTecnica.AJV.DataBase.sqlproj" Id="879a22c5-376b-4826-ad31-447a5d650888">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>
